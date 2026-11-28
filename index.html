@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>Developer Office Hours — Michel Araujo</title>
-  <meta name="description" content="One-on-one web performance tutoring and career coaching with Michel Araujo. Explore his AI-assisted apps and book a session.">
+  <meta name="description" content="Learn to work with AI coding agents on your own project. Book one-on-one coaching with Michel Araujo on AI-assisted development, web performance, or your next career move.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -14,7 +14,7 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="#main"><span class="mark" aria-hidden="true">›_</span>Developer Office Hours</a>
-      <nav aria-label="Main navigation"><a href="#coaching">Coaching</a><a href="#work">My work</a><a href="#contact">Contact</a></nav>
+      <nav aria-label="Main navigation"><a href="#coaching">Coaching</a><a href="#about">About</a><a href="#work">My work</a><a href="#contact">Contact</a></nav>
     </div>
   </header>
   <main id="main">
@@ -22,7 +22,7 @@
       <div class="hero-copy">
         <h1 id="hero-title">Developer<br><em>Office Hours</em></h1>
         <p class="byline">One-on-one coaching with <strong>Michel Araujo</strong></p>
-        <p class="intro">Bring a slow website or a career decision you’re working through. We’ll look at it together and work out what to try next.</p>
+        <p class="intro">Bring a feature you want to build with an AI coding agent. We’ll decide what to hand it, review what it changes, and test the result together.</p>
         <div class="actions"><a class="button" href="https://topmate.io/michel_araujo">Book on Topmate</a><a class="text-link" href="https://www.linkedin.com/in/michel-araujo-10431175/">Message me on LinkedIn</a></div>
       </div>
       <figure class="portrait-board">
@@ -35,6 +35,9 @@
         <p class="section-label">Coaching</p>
         <h2 id="topics-title">What we can work on</h2>
         <div class="topics">
+          <article class="topic agent-topic">
+            <div><h3>Working with AI coding agents</h3><p>Start with one change in your own codebase. We’ll write a brief that points the agent to the relevant code and describes what success looks like. Then we’ll read its diff together and choose a test that shows whether the change works.</p></div>
+          </article>
           <article class="topic">
             <span class="topic-icon" aria-hidden="true">▂▅▇</span>
             <div><h3>Web performance</h3><p>Bring a page that feels slow. We’ll investigate what’s holding it back, choose a change to test, and measure whether it helped.</p></div>
@@ -46,14 +49,17 @@
         </div>
       </div>
     </section>
+    <section class="wrap about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Michel</h2>
+      <div><p>I’m Michel Araujo, a full-stack engineer and tech lead with more than ten years in software development. I’ve written about how small changes in the browser affect web performance, and I’ve built and released an iOS app with AI. I bring that experience to office hours so we can work through a decision you’re facing in your own project.</p><a class="text-link" href="https://www.linkedin.com/in/michel-araujo-10431175/">See my background on LinkedIn</a></div>
+    </section>
     <section class="wrap work" id="work" aria-labelledby="work-title">
       <p class="section-label">My work</p>
-      <h2 id="work-title">Building with AI tools and agents</h2>
-      <p class="section-intro">I work with AI tools and agents as a developer. Here’s an app I built with AI.</p>
+      <h2 id="work-title">How I use AI agents</h2>
       <ul class="projects">
         <li class="project">
           <div class="app-image"><img src="assets/brew-coffee-time.jpg" alt="Brew Coffee Time showing a three-pour recipe for 10 grams of coffee" width="479" height="1040" loading="lazy"></div>
-          <div class="project-copy"><p class="project-platform">iPhone &amp; iPad</p><h3>Brew Coffee Time</h3><p>I built Brew Coffee Time with AI to help people plan a pour-over. Set your coffee amount and ratio, see how much water each pour needs, and follow the guided timer as you brew.</p><a class="text-link" href="https://apps.apple.com/br/app/brew-coffee-time/id6748541686?l=en-GB">View on the App Store</a></div>
+          <div class="project-copy"><p class="project-platform">iPhone &amp; iPad</p><h3>Brew Coffee Time</h3><p>I built this app with AI to help people measure and time each pour of a coffee recipe.</p><p>For the launch page, I gave my Hermes agent access to the app project. It used the features it found there to draft the page. I reviewed the draft and made the final edits before publishing it.</p><div class="project-links"><a class="text-link" href="https://michelaraujo.github.io/brew-coffee-time-page/">See the app’s landing page</a><a class="text-link" href="https://apps.apple.com/br/app/brew-coffee-time/id6748541686?l=en-GB">View on the App Store</a></div></div>
         </li>
       </ul>
     </section>
