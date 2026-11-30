@@ -68,7 +68,7 @@ h3 { font-size: clamp(1.5rem,2.6vw,2.1rem); letter-spacing: -.048em; font-weight
 .topic p, .project-copy > p:not(.project-platform) { margin-top: .85rem; }
 .about { border-bottom: 1px solid var(--line); }
 .bio { max-width: 62ch; margin-top: 2rem; font-size: 1.125rem; }
-.about a { display: inline-block; margin-top: 1rem; }
+.about .actions { margin-top: 1rem; }
 .projects { display: grid; gap: 1.5rem; margin-top: 2rem; }
 .project { display: grid; grid-template-columns: .85fr 1.15fr; align-items: stretch; border: 1px solid var(--line); border-radius: .6rem; overflow: hidden; }
 .app-image { height: 20rem; overflow: hidden; display: grid; justify-items: center; padding-top: 1.6rem; background: radial-gradient(ellipse at 80% 16%,#f8e3c5,transparent 64%),#d8b693; }
